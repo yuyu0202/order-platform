@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AmplicodePersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="order-platform.delivery-service.main" name="Default">
+        <packages>
+          <package value="org.yuyu.deliveryservice" />
+        </packages>
+      </persistence-unit>
+      <persistence-unit moduleName="order-platform.order-service.main" name="Default">
+        <packages>
+          <package value="org.yuyu.orderservice" />
+        </packages>
+      </persistence-unit>
+      <persistence-unit moduleName="order-platform.payment-service.main" name="Default">
+        <packages>
+          <package value="org.yuyu.paymentservice" />
+        </packages>
+      </persistence-unit>
+      <persistence-unit moduleName="order-platform.common-libs.main" name="Default">
+        <packages>
+          <package value="org.yuyu.commonlibs" />
+        </packages>
+      </persistence-unit>
+    </persistence-units>
+  </component>
+</project>
